@@ -1,10 +1,10 @@
 
 // main.js
-import { registerButtonEvent } from './eventModule.js';
-import { increaseSpeed, decreaseFuel } from './compositionModule.js';
-import { Dashboard } from './patternModule.js';
-import { createVehicle } from './factoryModule.js';
-import { EventEmitter } from './observerModule.js';
+import { registerButtonEvent } from './utils/eventModule.js';
+import { increaseSpeed, decreaseFuel } from './utils/compositionModule.js';
+import { Dashboard } from './utils/patternModule.js';
+import { createVehicle } from './utils/factoryModule.js';
+import { EventEmitter } from './utils/observerModule.js';
 
 // Create event bus and vehicle
 const eventBus = new EventEmitter();
