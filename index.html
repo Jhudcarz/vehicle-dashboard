@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Simple Vehicle Dashboard</h1>
+
+  <div class="dashboard">
+    <div>
+      <button id="btnStart">Start</button>
+      <button id="btnAccelerate" disabled>Accelerate</button>
+      <button id="btnStop" disabled>Stop</button>
+    </div>
+
+    <div class="progress-container speed">
+      <div class="progress-label">Speed</div>
+      <div class="progress-bar">
+        <div id="speed-fill" class="progress-fill" style="width: 0%;"></div>
+      </div>
+    </div>
+
+    <div class="progress-container fuel">
+      <div class="progress-label">Fuel</div>
+      <div class="progress-bar">
+        <div id="fuel-fill" class="progress-fill" style="width: 100%;"></div>
+      </div>
+    </div>
+
+    <div id="status" class="status">Vehicle not started.</div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
